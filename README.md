@@ -17,7 +17,8 @@
 9. Завершить программу.
 
 # Блок-схема
-<img width="247" height="442" alt="Диаграмма без названия (4)" src="https://github.com/user-attachments/assets/7a441481-6768-4de7-9588-bf1107edcf3a" />
+<img width="269" height="517" alt="Диаграмма без названия (1)" src="https://github.com/user-attachments/assets/c54c0180-30d4-4a12-9d88-22fd86d9de90" />
+
 
 
 
