@@ -9,7 +9,7 @@ int main() {
     scanf("%d %lf", &n, &x);
 
     for (int i = 1; i <= n; i++) {
-        sum += sin(pow(x, i));
+        sum += sin(x**i);
     }
 
     printf("%lf\n", sum);
